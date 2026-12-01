@@ -1,0 +1,15 @@
+[submodule "aoc2023"]
+	path = aoc2023
+	url = https://github.com/paspartu22/aoc2023.git
+[submodule "AoC2024"]
+	path = AoC2024
+	url = https://github.com/paspartu22/AoC2024.git
+[submodule "aoc2025"]
+	path = aoc2025
+	url = https://github.com/paspartu22/aoc2025.git
+[submodule "aoc2026"]
+	path = aoc2026
+	url = https://github.com/paspartu22/aoc2026.git
+[submodule "AoC2022"]
+	path = AoC2022
+	url = https://github.com/paspartu22/AoC2022.git
